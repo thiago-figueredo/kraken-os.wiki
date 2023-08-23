@@ -1,0 +1,1 @@
+Seja bem vindo ao rooted os, uma distro linux para facilitar seu dia a dia como estudante do curso de ciência da computação.
