@@ -26,3 +26,11 @@ Como no curso de ciência da computação do IFMA só estudamos linguagem C e Ja
 ## Segurança
 
 - [Nmap](https://nmap.org/)
+
+## Edição de documentos
+
+- [Libre Office](https://www.libreoffice.org/)
+
+## Navegadores
+
+- [Brave](https://www.libreoffice.org/)
