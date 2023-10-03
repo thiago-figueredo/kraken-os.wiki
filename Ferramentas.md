@@ -3,7 +3,7 @@
 - [Wireshark](https://www.wireshark.org/)
 
 ## Banco de dados
-- [Mysql](https://www.mysql.com/)
+- [MariaDB](https://mariadb.org/)
 
 ## Desenvolvimento
 
