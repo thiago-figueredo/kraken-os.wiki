@@ -8,14 +8,14 @@ Essa wiki documenta todas as etapas de implementação de um Sistema Operacional
 
 ## Ferramentas
 Em toda nossa jornada iremos utilizar uma máquina virtual, mas após a criação da máquina virtual e execução do .iso todo o resto será igual a um computador real após a execução do pen-drive bootável. Irei considerar que você saiba criar e executar um pen-drive bootável (caso queira instalar em seu computador físico) e também instalar o [VitualBox](https://www.virtualbox.org/) em seu PC, mas se você não tem esse conhecimento de como fazer, aqui estão alguns links que te ajudaram nisso:
-[VirtualBox: Saiba o que é, como funciona e como instalar!](https://blog.b2bstack.com.br/virtualbox/)
-[Como dar boot no computador pelo pendrive](https://tecnoblog.net/responde/boot-pen-drive-windows-mac/).
-[Especificação do computador](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Linux#especifica%C3%A7%C3%A3o-do-computador)
+- [VirtualBox: Saiba o que é, como funciona e como instalar!](https://blog.b2bstack.com.br/virtualbox/)
+- [Como dar boot no computador pelo pendrive](https://tecnoblog.net/responde/boot-pen-drive-windows-mac/).
+- [Especificação do computador](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Linux#especifica%C3%A7%C3%A3o-do-computador)
 
 ## Especificação de Hardware
-Processador: Intel® Core™ i5-10300H CPU @ 2.50GHz × 8
-Memória ram: 16GB
-Placa de vídeo: GTX 1650
-Sistema operacioal: Debian 12 Bookworm
-Disco: SSD NVMe m.2 256GB
-Placa de rede: Gigabit
+- Processador: Intel® Core™ i5-10300H CPU @ 2.50GHz × 8
+- Memória ram: 16GB
+- Placa de vídeo: GTX 1650
+- Sistema operacioal: Debian 12 Bookworm
+- Disco: SSD NVMe m.2 256GB
+- Placa de rede: Gigabit
