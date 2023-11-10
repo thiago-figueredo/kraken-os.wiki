@@ -33,4 +33,4 @@ Como no curso de ciência da computação do IFMA só estudamos linguagem C e Ja
 
 ## Navegadores
 
-- [Brave](https://www.libreoffice.org/)
+- [Chrome](https://www.google.com/intl/pt-BR/chrome/next-steps.html?installdataindex=empty&statcb=1&defaultbrowser=0)
