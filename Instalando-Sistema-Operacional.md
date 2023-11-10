@@ -4,6 +4,7 @@ Para baixar o `.iso` é muito simples, basta acessar o site oficial de download 
 
 # Criando máquina virtual
 Agora que já temos o `.iso` vamos criar nossa máquina virtual, basta abrir o VirtualBox e clicar em Novo
+
 ![image](https://github.com/thiago-figueredo/rooted-os/assets/104036614/9cf75de5-a357-43b8-85a8-35dfe516ea16)
 
 Irá abrir uma janela como essa, e nela você colocará o nome da sua máquina virtual e selecionará a .iso. Após isso é só clicar em Próximo
