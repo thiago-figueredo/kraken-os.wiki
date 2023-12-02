@@ -4,6 +4,7 @@
 
 ## Banco de dados
 - [MariaDB](https://mariadb.org/)
+- [pgAdmin](https://www.pgadmin.org/)
 
 ## Desenvolvimento
 
