@@ -1,6 +1,10 @@
-![IMG-20231021-WA0001](https://github.com/thiago-figueredo/rooted-os/assets/71792990/6ee27b0f-ca93-4b83-b111-677df3b79256)
+<div align="center">
+
+<img src="https://github.com/thiago-figueredo/rooted-os/assets/71792990/6ee27b0f-ca93-4b83-b111-677df3b79256" >
 
 Baixe aqui [kraken-os](https://drive.google.com/u/2/uc?id=1Xu4bj31BlY5yy7ampgEPA3S1gFd1ZNfL&export=download)
+
+</div>
 
 # [Introdução]()
 Como forma a auxiliar os estudantes de Ciências da Computação do
