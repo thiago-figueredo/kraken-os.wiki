@@ -1,6 +1,6 @@
 ![IMG-20231021-WA0001](https://github.com/thiago-figueredo/rooted-os/assets/71792990/6ee27b0f-ca93-4b83-b111-677df3b79256)
 
-Welcome to the [krakenOS](https://drive.google.com/u/0/uc?id=1O6eAYWFBiChq2ush_NnAjl2pGE_5wriE&export=download) wiki!
+Baixe aqui [kraken-os](https://drive.google.com/u/2/uc?id=1Xu4bj31BlY5yy7ampgEPA3S1gFd1ZNfL&export=download)
 
 # [Introdução]()
 Como forma a auxiliar os estudantes de Ciências da Computação do
