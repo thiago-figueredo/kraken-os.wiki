@@ -3,6 +3,13 @@
 Welcome to the [krakenOS](https://drive.google.com/u/0/uc?id=1O6eAYWFBiChq2ush_NnAjl2pGE_5wriE&export=download) wiki!
 
 # [Introdução]()
+Como forma a auxiliar os estudantes de Ciências da Computação do
+Instituto Federal de Educação, Ciência e Tecnologia do Maranhão -
+Campus Imperatriz (IFMA), buscamos entender as dificuldades
+anseios dos alunos frente à maneira atual de configuração dos
+computadores da rede e, assim, desenvolver um sistema capaz de
+atender aos requisitos desses estudantes..
+
 Essa wiki documenta todas as etapas de implementação de um Sistema Operacional Linux proposto pelo professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) na disciplina de Redes de Computadores I do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto implementado por [Alberto Felipe Monteiro Sena](https://github.com/albertofelipe), [Faymerson Alves de Sousa](https://github.com/Faymer), [Joana Cristina Carvalho Silva](https://github.com/joanacristinacs), [Lucas Vinícius Rodrigues Frazão](https://github.com/lucasviniciusfrazao), [Pedro Gabriel Silva Fernandes Lima](https://github.com/pedrogabriel2002) e [Thiago Figueredo da Costa Antunes](https://github.com/thiago-figueredo).
 
 ## Ferramentas
