@@ -27,3 +27,56 @@ Essa parte iremos colocar 20GB de disco para ser usado pela máquina virtual, e 
 Nesse momento aparecerá um resumo das configurações, aperte em Finalizar
 
 ![CRIANDO-VM-5](https://github.com/thiago-figueredo/rooted-os/assets/104036614/23ab7b0b-925c-4c49-99e8-28a735b17485)
+
+Selecione start installer e aperte enter
+
+![INSTALANDO-VM-1](https://github.com/thiago-figueredo/kraken-os/assets/74860544/f60aafa1-9c6b-4530-849d-ad43f3cbc6dc)
+
+Escolha uma senha do usuário root e clique em continue
+
+![INST-1](https://github.com/thiago-figueredo/kraken-os/assets/74860544/abef0aee-7f1f-4fd4-aae2-2a8f92472a52)
+
+Escolha o nome completo para o novo usuário
+
+![INST-2](https://github.com/thiago-figueredo/kraken-os/assets/74860544/3a36f1a0-b086-4eff-ae33-ca316deffd5d)
+
+Escolha um usuário para sua conta e clique em continue
+
+![INST-3](https://github.com/thiago-figueredo/kraken-os/assets/74860544/917d4644-47b0-4b2a-aeb1-44e705a7e3fe)
+
+Escolha uma senha para o novo usuário e clique em continue
+
+![INST-4](https://github.com/thiago-figueredo/kraken-os/assets/74860544/93cca1f9-0d74-45b8-90dd-a0b134aae92a)
+
+Aguarde a instalação do sistema
+
+![INST-5](https://github.com/thiago-figueredo/kraken-os/assets/74860544/8c2350d1-9980-41e7-ad14-630819f3e76f)
+
+Selecione yes e aperte continue
+
+![INST-6](https://github.com/thiago-figueredo/kraken-os/assets/74860544/00892197-b473-4654-b10b-96a2ecef37bc)
+
+Aguarde a configuraçõ do gerenciado de pacotes
+
+![INST-7](https://github.com/thiago-figueredo/kraken-os/assets/74860544/81589d17-abdc-4cea-82b7-033f9915e4a4)
+
+Aguarde a instalação do boot loader
+
+![INST-8](https://github.com/thiago-figueredo/kraken-os/assets/74860544/f730d446-4fd5-4b3b-b2d6-d0dcc9b83dbb)
+
+Escolha em qual partição montar o boot loader
+
+![INST-9](https://github.com/thiago-figueredo/kraken-os/assets/74860544/9e7b6255-9d8d-4774-b15e-eeff45c7c9cd)
+
+Aguarde a finalização da instalação
+
+![INST-19](https://github.com/thiago-figueredo/kraken-os/assets/74860544/a4536e88-5391-4f4d-9456-4ae405f41a3d)
+
+Uma vez montado o boot loader selecione a iso do debian gnu linux
+
+![INST-11](https://github.com/thiago-figueredo/kraken-os/assets/74860544/ae947c75-dbbc-4465-8435-3623eb4308f6)
+
+Aqui é tela inicial do sistema operacional
+
+![DESKTOP-1](https://github.com/thiago-figueredo/kraken-os/assets/74860544/13f851af-088d-4ff5-a7e8-3a1d12f2391c)
+
